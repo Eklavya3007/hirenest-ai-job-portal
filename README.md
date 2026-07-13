@@ -1,4 +1,4 @@
-# 🚀 AI Job Portal
+# 🚀 Hirenest AI Job Portal
 
 An AI-powered full-stack Job Portal that helps job seekers find opportunities, analyze resumes, receive AI-powered career insights, and manage applications through a modern, responsive interface.
 
